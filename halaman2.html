@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NontonAjah - Action Theme</title>
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: Arial, sans-serif;
+        color: white;
+        background: url('https://images.nvidia.com/geforce/news/spider-man-remastered-pc-dlss-ray-tracing-geforce-rtx-trailer/marvels-spider-man-remastered-pc-screenshot-001.jpg') center/cover no-repeat fixed;
+    }
+
+    .logo {
+        position: absolute;
+        top: 20px;
+        left: 40px;
+        font-size: 22px;
+        font-weight: bold;
+        background: yellow;
+        padding: 4px 8px;
+        color: black;
+        border-radius: 4px;
+        text-decoration: none;
+        z-index: 9999;
+    }
+
+    .top-menu {
+        position: absolute;
+        top: 20px;
+        right: 40px;
+        display: flex;
+        gap: 40px;
+        font-size: 18px;
+        font-weight: bold;
+        z-index: 9999;
+    }
+
+    .top-menu a {
+        color: white;
+        text-decoration: none;
+        transition: 0.3s;
+    }
+
+    .top-menu a:hover {
+        color: yellow;
+    }
+
+    .hero {
+        position: relative;
+        height: 70vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        background: rgba(0, 0, 0, 0.5);
+        backdrop-filter: blur(4px);
+        z-index: 1;
+    }
+
+    .hero h1 {
+        font-size: 4rem;
+        color: yellow;
+        text-shadow: 0 0 20px black;
+        transition: 0.4s;
+    }
+
+    .container {
+        padding: 60px 10%;
+    }
+
+    .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 30px;
+    }
+
+    .card {
+        background: rgba(0,0,0,0.6);
+        padding: 20px;
+        border-radius: 10px;
+        border: 2px solid red;
+        box-shadow: 0 0 10px red;
+        transition: 0.3s;
+        text-align: center;
+    }
+
+    .card:hover {
+        transform: scale(1.05);
+        box-shadow: 0 0 20px yellow;
+        border-color: yellow;
+    }
+
+    .card img {
+        width: 100%;
+        border-radius: 10px;
+        margin-bottom: 15px;
+        border: 2px solid yellow;
+    }
+
+    .card h3 {
+        color: yellow;
+        margin: 10px 0;
+    }
+
+    footer {
+        text-align: center;
+        padding: 20px;
+        margin-top: 40px;
+        opacity: 0.7;
+    }
+</style>
+</head>
+<body>
+
+
+<a href="index.html" class="logo">NontonAjah</a>
+<div class="top-menu">
+    <a href="halaman1.html">Sci-Fi</a>
+    <a href="halaman2.html">Action</a>
+    <a href="halaman3.html">Horror</a>
+    <a href="halaman4.html">Komedi</a>
+</div>
+
+
+<div class="hero">
+    <h1 id="heroText">SELAMAT DATANG DI FILM ACTION</h1>
+</div>
+
+<div class="container">
+    <h2>Film-Film Action</h2>
+
+    <div class="grid">
+
+        
+        <div class="card">
+            <img src="https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p9360990_p_v12_at.jpg" alt="Pacific Rim 1">
+            <h3>Pacific Rim</h3>
+            <p>Pacific Rim bercerita tentang dunia yang diserang oleh Kaiju, monster raksasa yang muncul dari celah antardimensi di dasar laut. Untuk melawan ancaman itu, manusia menciptakan Jaeger, robot raksasa yang dikendalikan oleh dua pilot melalui koneksi mental bernama drift. Raleigh Becket, mantan pilot yang kehilangan saudaranya dalam pertempuran, dipanggil kembali ketika Kaiju semakin kuat dan serangan mereka mencapai titik kritis. Bersama partner barunya, Mako Mori, ia mengoperasikan Jaeger legendaris Gipsy Danger dalam misi terakhir untuk menutup portal dan menghentikan invasi yang dapat mengakhiri umat manusia.
+<br>
+<br>
+Cast: 
+Charlie Hunnam, Idris Elba, Rinko Kikuchi, Charlie Day, Ron Perlman</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images-cdn.ubuy.co.id/634d09bd8f80ab5eb46053cf-jumanji-welcome-to-the-jungle-movie.jpg" alt="Jumanji">
+            <h3>Jumanji</h3>
+            <p>Jumanji mengisahkan sebuah permainan misterius yang dapat membawa dunia game ke dunia nyata. Ketika para tokoh membuka atau terjebak dalam permainan tersebut, mereka harus menghadapi tantangan berbahaya, makhluk liar, dan teka-teki yang hanya bisa diselesaikan dengan kerja sama. Setiap pemain memiliki peran dan kemampuan unik yang menentukan peluang mereka untuk bertahan hidup. Petualangan penuh humor, aksi, dan kejutan ini menunjukkan bagaimana keberanian dan persahabatan dapat membantu mereka menemukan jalan keluar dari dunia Jumanji yang penuh bahaya.
+<br>
+<br>
+Cast:
+Dwayne Johnson, Kevin Hart, Jack Black, Karen Gillan, Nick Jonas. </p>
+
+        </div>
+
+        <div class="card">
+            <img src="https://www.sonypictures.ie/sites/ireland/files/2021-01/spider_man_homecoming_rating.jpg" alt="Spider-Man: Homecoming">
+            <h3>Spider-Man: Homecoming</h3>
+            <p>Film Spider Man Homecoming mengisahkan Peter Parker yang berusaha menyeimbangkan hidupnya sebagai siswa SMA dengan tugasnya menjadi pahlawan berkostum setelah peristiwa besar yang melibatkan para Avengers. Ia ingin membuktikan bahwa dirinya bukan hanya anak yang butuh penjagaan Tony Stark melainkan pahlawan yang mampu menghadapi ancaman nyata. Saat penjahat bernama Vulture mulai menyebarkan senjata berbahaya yang berasal dari teknologi alien Peter harus mengambil risiko besar demi melindungi kota sambil belajar arti tanggung jawab yang sesungguhnya sebagai Spider Man.
+<br>
+<br>
+Cast: 
+Tom Holland, Michael Keaton, Robert Downey Jr., Marisa Tomei, Zendaya, Jon Favreau, Jacob Batalon</p>
+        </div>
+
+        <div class="card">
+            <img src="https://m.media-amazon.com/images/M/MV5BZGQ5NGEyYTItMjNiMi00Y2EwLTkzOWItMjc5YjJiMjMyNTI0XkEyXkFqcGc@._V1_.jpg" alt="Mission Impossible">
+            <h3>Mission Impossible</h3>
+            <p>Dalam film Mission: Impossible – Dead Reckoning, Ethan Hunt dan timnya menghadapi ancaman baru berupa teknologi berbahaya yang dapat mengacaukan tatanan dunia. Mereka harus berlomba dengan waktu untuk menghentikan pihak-pihak yang ingin menyalahgunakan teknologi tersebut. Petualangan ini membawa Ethan ke berbagai negara, menghadapi pengkhianatan, keputusan sulit, dan aksi penyamaran khas yang penuh ketegangan sambil mempertahankan kepercayaan timnya.
+<br>
+<br>
+Cast: 
+Tom Cruise, Rebecca Ferguson, Simon Pegg, Ving Rhames, Hayley Atwell, Esai Morales</p>
+        </div>
+
+        <div class="card">
+            <img src="https://m.media-amazon.com/images/M/MV5BMTMxNTMwODM0NF5BMl5BanBnXkFtZTcwODAyMTk2Mw@@._V1_FMjpg_UX1000_.jpg" alt="The Dark Knight">
+            <h3>The Dark Knight</h3>
+            <p>Film The Dark Knight menceritakan perjuangan Batman dalam menjaga Gotham dari kekacauan yang diciptakan Joker seorang penjahat dengan pemikiran penuh kekacauan yang ingin membuktikan bahwa semua orang dapat berubah menjadi jahat dalam kondisi tertentu. Di tengah usaha Batman untuk membawa keadilan ia harus berhadapan dengan dilema moral serta pengorbanan besar ketika Joker menargetkan orang orang terdekatnya termasuk Harvey Dent seorang jaksa yang awalnya menjadi simbol harapan bagi Gotham. Pertarungan antara kedua tokoh itu bukan hanya soal fisik tetapi juga perang psikologis yang menentukan arah masa depan kota dan tegaknya nilai kebenaran.
+<br>
+<br>
+Cast: 
+Christian Bale, Heath Ledger, Aaron Eckhart, Gary Oldman, Michael Caine, Morgan Freeman</p>
+        </div>
+
+    </div>
+</div>
+
+<footer>
+    © 2025 NontonAjah — Action Theme
+</footer>
+
+<script>
+    const heroText = document.getElementById("heroText");
+    let isBig = true;
+
+    setInterval(() => {
+        heroText.style.transform = isBig ? "scale(1.1)" : "scale(1)";
+        isBig = !isBig;
+    }, 800);
+</script>
+
+</body>
+</html>

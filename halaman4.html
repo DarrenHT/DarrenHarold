@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NontonAjah - Comedy Zone</title>
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        background: linear-gradient(135deg, #ffdf6b, #ffa64d);
+        font-family: 'Poppins', sans-serif;
+        color: #222;
+    }
+
+    .top-menu {
+      position: absolute;
+      top: 20px;
+      right: 40px;
+      display: flex;
+      gap: 40px;
+      font-size: 18px;
+      font-weight: bold;
+      z-index: 999;
+    }
+    .top-menu a {
+        color: #000;
+        text-decoration: none;
+        background: #fff;
+        padding: 6px 12px;
+        border-radius: 6px;
+        transition: 0.3s;
+    }
+    .top-menu a:hover {
+        background: #ffcc00;
+        transform: scale(1.1);
+    }
+
+    .logo {
+        position: absolute;
+        top: 20px;
+        left: 40px;
+        font-size: 24px;
+        font-weight: bold;
+        background: #ffae00fd;
+        padding: 6px 10px;
+        text-decoration: none;
+        color: black;
+        border-radius: 6px;
+        z-index: 999;
+    }
+
+    header {
+        text-align: center;
+        padding: 100px 20px 40px;
+    }
+     #heroText {
+        font-size: 3.5rem;
+        font-weight: 800;
+        color: #fff;
+        letter-spacing: 2px;
+        text-shadow:
+            0 0 10px #ffcc00,
+            0 0 20px #ff9900,
+            0 0 40px #ff7b00;
+        animation: comedyPulse 2s infinite ease-in-out;
+    }
+
+    .container {
+        padding: 50px;
+    }
+
+    footer {
+        text-align: center;
+        padding: 20px;
+        margin-top: 40px;
+        opacity: 0.7;
+    }
+
+
+    .movie-container {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+        gap: 25px;
+        padding: 40px;
+    }
+    .movie-card {
+        background: #fff;
+        border-radius: 20px;
+        padding: 20px;
+        text-align: center;
+        box-shadow: 0 5px 12px rgba(0,0,0,0.2);
+        transition: 0.25s;
+    }
+    .movie-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    }
+    .movie-card img {
+        width: 100%;
+        border-radius: 15px;
+    }
+
+    .btn-watch {
+        margin-top: 10px;
+        background: #ffcc00;
+        color: #000;
+        padding: 8px 16px;
+        border-radius: 8px;
+        cursor: pointer;
+        display: inline-block;
+        font-weight: bold;
+        transition: 0.3s;
+    }
+    .btn-watch:hover {
+        background: #ffea00;
+        transform: scale(1.1);
+    }
+</style>
+</head>
+<body>
+
+<a href="index.html" class="logo">NontonAjah</a>
+
+<div class="top-menu">
+    <a href="halaman1.html">Sci-Fi</a>
+    <a href="halaman2.html">Action</a>
+    <a href="halaman3.html">Horror</a>
+    <a href="halaman4.html">Komedi</a>
+</div>
+
+<header>
+    <h1 id="heroText">SELAMAT DATANG DI FILM KOMEDI</div>
+</header>
+
+<div class="container">
+    <h2>Film-Film Komedi</h2>
+
+<div class="movie-container">
+
+    <div class="movie-card">
+            <img src="https://m.media-amazon.com/images/M/MV5BMTg5MzUxNzgxNV5BMl5BanBnXkFtZTgwMTM2NzQ3MjI@._V1_FMjpg_UX1000_.jpg" alt="The Boss Baby">
+        </a>
+        <h3>The Boss Baby</h3>
+        <p style="font-size:14px; line-height:1.4; margin-top:10px; color:#333;">
+            Film The Boss Baby mengikuti kisah Tim Templeton seorang anak tunggal yang merasa hidupnya penuh perhatian dan kebahagiaan sampai kedatangan seorang bayi yang ternyata bisa berbicara dan berperilaku seperti bos. Bayi tersebut datang dalam misi rahasia untuk menghentikan rencana sebuah perusahaan hewan peliharaan yang berpotensi menghilangkan cinta manusia terhadap bayi. Meskipun awalnya saling bersaing dan cemburu Tim dan si bayi akhirnya bekerja sama untuk menyelesaikan misi itu sambil menyadari arti penting keluarga dan kasih sayang yang sebenarnya.
+        <br><br>Cast: Alec Baldwin, Miles Bakshi, Jimmy Kimmel, Lisa Kudrow, Steve Buscemi, Conrad Vernon
+        </p>
+  
+    </div>
+
+    <div class="movie-card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/4/40/Agak_Laen_%28Menyala_Pantiku%21%29.jpg" alt="Agak Laen">
+        </a>
+        <h3>Agak Laen 1</h3>
+        <p style="font-size:14px; line-height:1.4; margin-top:10px; color:#333;">
+            Agak Laen mengikuti kisah empat sahabat, yaitu: Oki, Bene, Jegel, dan Boris yang bekerja sebagai penjaga rumah hantu di sebuah pasar malam, tetapi selalu gagal menarik pengunjung karena atraksinya sangat tidak menyeramkan. Suatu hari, sebuah kecelakaan tak terduga membuat salah satu pengunjung meninggal di dalam wahana mereka. Panik dan takut ditangkap polisi, mereka menyembunyikan kejadian itu, namun hal tersebut malah membuat rumah hantu mereka menjadi sangat viral karena dianggap benar-benar angker. Situasi makin kacau saat polisi mulai curiga, arwah yang gentayangan ikut memperkeruh keadaan, dan rahasia mereka terancam terbongkar. Film ini memadukan horor, komedi absurd, dan kekonyolan khas keempat karakter yang membuat penonton tertawa sekaligus tegang.
+        <br><br>Cast: Bene Dion, Boris Bokir, Oki Rengga, Jegel Jenggot, Indra Jegel
+        </p>
+ 
+    </div>
+
+    <div class="movie-card">
+            <img src="https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p21702_p_v13_ag.jpg" alt="Rush Hour">
+        </a>
+        <h3>Rush Hour</h3>
+        <p style="font-size:14px; line-height:1.4; margin-top:10px; color:#333;">
+            Rush Hour adalah film aksi-komedi yang menceritakan petualangan detektif Hong Kong, Inspector Lee, yang harus bekerja sama dengan polisi Los Angeles yang ceroboh, James Carter, untuk menyelamatkan putri seorang diplomat China yang diculik. Meski berbeda budaya dan gaya kerja, Lee yang serius dan Carter yang kocak harus mengatasi perbedaan mereka untuk menangkap para penculik. Film ini dipenuhi aksi laga yang seru sekaligus humor slapstick yang mengocok perut.
+        <br><br>Cast: Jackie Chan, Chris Tucker, Tom Wilkinson, Elizabeth Peña, Tzi Ma, Ken Leung
+        </p>
+
+    </div>
+
+
+    <div class="movie-card">
+            <img src="https://m.media-amazon.com/images/M/MV5BOTFhYThhYjItYTk0YS00ODNiLWJlOGMtZWVkMDJlZDhlMTAxXkEyXkFqcGc@._V1_.jpg" alt="Susah Sinyal">
+        </a>
+        <h3>Susah Sinyal</h3>
+        <p style="font-size:14px; line-height:1.4; margin-top:10px; color:#333;">
+            Film Susah Sinyal bercerita tentang Rara, seorang ibu single parent yang sibuk dan jarang punya waktu untuk putrinya, Kirana. Ketika Kirana tinggal sementara di rumah neneknya, Rara ikut menemaninya dan menghadapi berbagai konflik serta kesalahpahaman antara mereka. Meski awalnya hubungan mereka canggung, berbagai momen lucu dan hangat membuat mereka mulai saling memahami, belajar pentingnya komunikasi, kejujuran, dan usaha mempererat hubungan keluarga.
+        <br><br>Cast: Adinia Wirasti, Aurora Ribero, Ernest Prakasa, Refal Hady, Valerie Thomas, Niniek L. Karim, Chew Kin Wah.
+        </p>
+  
+    </div>
+
+
+    <div class="movie-card">
+            <img src="https://i.pinimg.com/736x/3a/5d/a1/3a5da1beb394eb0cf1f9122201a79248.jpg" alt="Despicable Me 2">
+        </a>
+        <h3>Despicable Me 2</h3>
+        <p style="font-size:14px; line-height:1.4; margin-top:10px; color:#333;">
+           Film Despicable Me 2 bercerita tentang Gru mantan penjahat super yang kini berusaha menjalani hidup normal sebagai ayah bagi ketiga anak angkatnya namun kedamaiannya terganggu ketika ia direkrut oleh Liga Anti Penjahat untuk menangkap sosok jahat baru yang mengancam dunia. Gru bekerja sama dengan agen Lucy Wilde dalam misi penuh aksi dan humor sambil menghadapi berbagai kekacauan yang ditimbulkan oleh para Minion yang lucu namun ceroboh. Di tengah menjalankan tugas Gru mulai merasakan cinta kepada Lucy dan perlahan menyadari bahwa menjadi pahlawan bukan hanya menyelamatkan dunia tetapi juga berjuang untuk mempertahankan keluarga yang ia cintai.
+        <br><br>Cast: Steve Carell, Jason Segel, Miranda Cosgrove, Dana Gaier, Elsie Fisher, Russell Brand, Kristen Wiig
+        </p>
+
+    </div>
+
+ 
+    <div class="movie-card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQg_Lj-AwA3TKS-FSwZ8c8V0zDIA4cnGrMGz0tGfAzakmcYhWr6ndm6EXpSrYYXCprXW9d6&s=10" alt="Shrek">
+        </a>
+        <h3>Shrek</h3>
+        <p style="font-size:14px; line-height:1.4; margin-top:10px; color:#333;">
+            Shrek bercerita tentang seorang ogre bernama Shrek yang hidup menyendiri di rawa dan menikmati ketenangannya. Namun semuanya berubah ketika sekelompok makhluk dongeng diusir dari kerajaan dan menumpang tinggal di rawa miliknya. Untuk mendapatkan kembali tempat tinggalnya yang damai, Shrek setuju pada perjanjian dengan Lord Farquaad untuk menyelamatkan Putri Fiona yang dikurung di sebuah kastil. Dalam perjalanannya bersama Donkey yang cerewet, Shrek menemukan bahwa Fiona memiliki rahasia besar dan bahwa penampilan bukanlah segalanya. Film ini menggabungkan humor, petualangan, dan pesan tentang menerima diri sendiri apa adanya.
+        <br><br>Cast: Mike Myers, Eddie Murphy, Cameron Diaz, John Lithgow, Vincent Cassel
+        </p>
+
+    </div>
+
+</div>
+
+<footer>
+    © 2025 NontonAjah — Komedi Theme
+</footer>
+
+<script>
+    const horrorText = document.getElementById("heroText");
+    let big = true;
+
+    setInterval(() => {
+        horrorText.style.transform = big ? "scale(1.01)" : "scale(1)";
+        horrorText.style.textShadow = big ? "0 0 25px green" : "0 0 10px green";
+        big = !big;
+    }, 700);
+</script>
+</body>
+</html>

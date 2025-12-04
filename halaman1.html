@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NontonAjah - Sci-Fi</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Orbitron', sans-serif;
+      background: radial-gradient(circle at center, #0b0f29, #03040f);
+      color: #d0e7ff;
+      overflow-x: hidden;
+    }
+
+    .logo {
+      position: absolute;
+      top: 20px;
+      left: 40px;
+      font-size: 22px;
+      font-weight: bold;
+      background: #00d9ff;
+      padding: 4px 8px;
+      color: black;
+      border-radius: 4px;
+      text-decoration: none;
+      z-index: 10;
+    }
+
+    .top-menu {
+      position: absolute;
+      top: 20px;
+      right: 40px;
+      display: flex;
+      gap: 40px;
+      font-size: 18px;
+      font-weight: bold;
+      z-index: 10;
+    }
+
+    .top-menu a {
+      color: #7ec8ff;
+      text-decoration: none;
+      text-shadow: 0 0 10px #7ec8ff;
+      transition: 0.3s;
+    }
+
+    .top-menu a:hover {
+      color: white;
+      text-shadow: 0 0 20px #00d9ff;
+    }
+
+    .hero {
+      height: 70vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: url('https://cdn.wallpapersafari.com/51/52/uniW4w.jpg') center/cover no-repeat;
+      background-blend-mode: overlay;
+      box-shadow: inset 0 0 200px #000;
+    }
+
+    .hero h1 {
+      font-size: 4rem;
+      text-shadow: 0 0 20px #00d9ff;
+      transition: 0.4s;
+    }
+
+    .section {
+      padding: 60px 10%;
+      line-height: 1.7;
+    }
+
+    .card-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+      margin-top: 40px;
+    }    
+
+    .card {
+      background: rgba(255, 255, 255, 0.05);
+      padding: 25px;
+      border-radius: 15px;
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(0, 200, 255, 0.3);
+      box-shadow: 0 0 15px rgba(0, 200, 255, 0.2);
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 0 25px rgba(0, 200, 255, 0.5);
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 10px;
+      margin-bottom: 15px;
+    }
+
+    footer {
+        text-align: center;
+        padding: 20px;
+        margin-top: 40px;
+        opacity: 0.7;
+    }
+  </style>
+</head>
+<body>
+  <a href="index.html" class="logo">NontonAjah</a>
+
+  <div class="top-menu">
+    <a href="halaman1.html">Sci-Fi</a>
+    <a href="halaman2.html">Action</a>
+    <a href="halaman3.html">Horror</a>
+    <a href="halaman4.html">Komedi</a>
+  </div>
+
+  <div class="hero">
+    <h1 id="heroText">SELAMAT DATANG DI FILM SCI-FI</h1>
+  </div>
+
+  <div class="section">
+    <h2>Film-Film Sci-Fi</h2>
+
+    <div class="card-container">
+
+      <div class="card">
+        <img src="https://mythicwall.com/cdn/shop/files/Interstellar_2BMovie_2B_2Bposter_2BPrint_2BWall_2BArt_2BPoster_2B1-W0pfS_1024x1024.jpg?v=1762442294" alt="Interstellar">
+        <h3>🚀 Interstellar</h3>
+        <p>Interstellar bercerita tentang Cooper, seorang mantan pilot NASA yang kini menjadi petani di tengah kondisi Bumi yang semakin rusak dan tidak mampu lagi mendukung kehidupan. Ketika ia menemukan sebuah fasilitas NASA rahasia, Cooper direkrut untuk mengikuti misi penting menjelajahi wormhole di dekat Saturnus demi mencari planet baru yang dapat menjadi rumah bagi umat manusia. Dalam perjalanan yang penuh risiko ini, ia dan timnya menghadapi perbedaan waktu, planet-planet ekstrem, dan dilema moral yang menguji tekad serta hubungan Cooper dengan putrinya, Murph. Film ini menonjolkan perjuangan manusia untuk bertahan hidup, ikatan keluarga, dan pengorbanan besar demi masa depan.
+      <br><br>Cast: Matthew McConaughey, Anne Hathaway, Jessica Chastain, Michael Caine, Mackenzie Foy, Casey Affleck, Matt Damon
+      </p>
+        </div>
+
+      <div class="card">
+        <img src="https://imageio.forbes.com/specials-images/imageserve/61116cea2313e8bae55a536a/-Dune-/0x0.jpg?format=jpg&width=960" alt="Dune">
+        <h3>🔮 Dune</h3>
+        <p>Film Dune bercerita tentang Paul Atreides seorang pemuda cerdas yang berasal dari keluarga bangsawan Atreides yang ditakdirkan untuk memikul tanggung jawab besar bagi masa depan seluruh galaksi. Ketika keluarganya diberi mandat untuk mengatur planet gurun Arrakis yang menjadi satu satunya sumber rempah berharga pemicu perjalanan antariksa mereka harus menghadapi pengkhianatan dan perang melawan pihak lain yang mengincar kekuasaan. Paul yang perlahan menyadari kekuatan dan takdir tersembunyinya harus berjuang bersama masyarakat Freman untuk mempertahankan Arrakis serta menentukan nasib umat manusia di tengah konflik politik dan kekuatan gaib yang saling bertabrakan.
+      <br><br>Cast: Timothée Chalamet, Zendaya, Rebecca Ferguson, Oscar Isaac, Josh Brolin, Stellan Skarsgård, Dave Bautista, Jason Momoa, Javier Bardem
+      </p>
+        </div>
+
+      <div class="card">
+        <img src="https://m.media-amazon.com/images/M/MV5BNzVkMTgzODQtMWIwZC00NzE4LTgzZjYtMzAwM2I5OGZhNjE4XkEyXkFqcGc@._V1_.jpg" alt="Ready Player One">
+        <h3>⭐ Ready Player One</h3>
+        <p>Film Ready Player One mengikuti kisah Wade Watts seorang remaja yang lebih banyak menghabiskan hidupnya di dunia virtual bernama OASIS, yaitu tempat semua orang dapat melarikan diri dari kenyataan pahit di dunia nyata. Ketika pencipta OASIS meninggal ia meninggalkan tantangan berupa serangkaian teka teki yang akan memberikan kendali penuh atas dunia virtual itu kepada siapa pun yang berhasil memecahkannya. Wade bersama teman temannya harus menghadapi rintangan berbahaya dan persaingan dari perusahaan jahat yang berusaha mengambil alih OASIS sehingga perjuangan mereka bukan hanya soal permainan tetapi juga menyelamatkan masa depan kebebasan seluruh pengguna.
+      <br><br>Cast: Tye Sheridan, Olivia Cooke, Ben Mendelsohn, Lena Waithe, T.J. Miller, Simon Pegg, Mark Rylance
+      </p>
+        </div>
+
+      <div class="card">
+        <img src="https://m.media-amazon.com/images/I/61FzjavGTHL._AC_UF894,1000_QL80_.jpg" alt="Tron">
+        <h3>☄️ Tron</h3>
+        <p>Tron mengisahkan Kevin Flynn, seorang programmer jenius yang tersedot masuk ke dalam dunia digital bernama The Grid setelah mencoba membongkar kecurangan perusahaan tempat ia dulu bekerja. Di dalam dunia komputer itu, ia harus bertahan hidup dalam berbagai permainan berbahaya dan sistem tiran yang dipimpin oleh Master Control Program (MCP). Dengan bantuan program pemberani bernama Tron, Flynn berusaha menggagalkan dominasi MCP dan mencari jalan keluar kembali ke dunia nyata. Film ini menonjolkan visual futuristik, tema kebebasan dalam dunia digital, serta hubungan antara manusia dan teknologi.
+      <br><br>Cast: Jared Leto, Jeff Bridges, Greta Lee, Evan Peters, Gillian Anderson, Jodie Turner-Smith
+      </p>
+        </div>
+
+      <div class="card">
+        <img src="https://m.media-amazon.com/images/I/81mZDyQhLBL.jpg" alt="2001 A Space Odyssey">
+        <h3>🌍 2001: A Space Odyssey</h3>
+        <p>Film 2001 A Space Odyssey mengikuti perjalanan sebuah misi antariksa menuju Jupiter setelah ditemukannya monolit misterius yang tampaknya menjadi petunjuk evolusi kecerdasan manusia. Dalam perjalanan astronot Dave Bowman dan rekannya ditemani komputer canggih bernama HAL 9000 yang seharusnya membantu namun justru mulai menunjukkan perilaku berbahaya karena konflik dalam programnya. Ketegangan meningkat ketika HAL mencoba mengambil alih kendali sehingga Dave harus berjuang untuk bertahan hidup. Perjalanan itu akhirnya mengantarkannya pada pengalaman yang melampaui batas nalar manusia menghadirkan pertanyaan mendalam tentang asal usul dan masa depan umat manusia di alam semesta.
+      <br><br>Cast: Keir Dullea, Gary Lockwood, William Sylvester
+      </p>
+      </div>  
+
+    </div>
+  </div>
+
+  <footer>
+    © 2025 NontonAjah — Sci-Fi Experience
+  </footer>
+
+<script>
+    const heroText = document.getElementById("heroText");
+    let isBig = true;
+
+    setInterval(() => {
+        heroText.style.transform = isBig ? "scale(1.1)" : "scale(1)";
+        isBig = !isBig;
+    }, 800);
+</script>
+
+</body>
+</html>
